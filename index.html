@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIGHT INFINITY - Global Workforce Partners</title>
+    <meta name="description"
+        content="EIGHT INFINITY - A leading recruitment and staffing agency. Dedicated to connecting top-tier talent from across Asia and Africa with industry leaders in the GCC.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- FontAwesome for Icons (using CDN for simplicity) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Header -->
+    <header id="main-header">
+        <!-- Main Navigation -->
+        <nav class="main-nav">
+            <div class="container nav-content">
+                <div class="logo">
+                    <a href="#" class="logo-link">
+                        <img src="images/logo.png" alt="EIGHT INFINITY Logo" class="logo-img">
+                        <div class="logo-text-group">
+                            <span class="brand-name">EIGHT INFINITY</span>
+                            <span class="brand-tagline">Endless Potential</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="nav-links-desktop">
+                    <a href="#hero">Home</a>
+                    <a href="#global-network">Global Network</a>
+                    <a href="#about-us">About Us</a>
+                    <a href="#contact-us">Contact</a>
+                    <a href="#" class="btn-login" id="header-login-btn"><i class="fas fa-user"></i> Login</a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle Navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay" id="mobile-menu">
+            <button class="mobile-menu-close" id="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="mobile-menu-content">
+                <div class="mobile-brand">
+                    <img src="images/logo.png" alt="EIGHT INFINITY Logo" class="mobile-logo">
+                    <span class="mobile-brand-name">EIGHT INFINITY</span>
+                </div>
+                <nav class="mobile-nav-links">
+                    <a href="#hero" class="mobile-nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                    <a href="#solutions" class="mobile-nav-link">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Solutions</span>
+                    </a>
+                    <a href="#about-us" class="mobile-nav-link">
+                        <i class="fas fa-info-circle"></i>
+                        <span>About Us</span>
+                    </a>
+                    <a href="#global-network" class="mobile-nav-link">
+                        <i class="fas fa-globe"></i>
+                        <span>Global Network</span>
+                    </a>
+                    <a href="#careers" class="mobile-nav-link">
+                        <i class="fas fa-user-tie"></i>
+                        <span>Careers</span>
+                    </a>
+                    <a href="#contact-us" class="mobile-nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                    <a href="#" class="mobile-nav-link mobile-login-btn" id="mobile-login-btn">
+                        <i class="fas fa-user"></i>
+                        <span>Login</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-container">
+            <canvas id="hero-canvas"></canvas>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="fade-in-up">Bridging Borders to Deliver <span class="highlight">Infinite</span> Global
+                Opportunities
+            </h1>
+            <h2 class="fade-in-up delay-1">Workforce Experts in the GCC</h2>
+            <p class="fade-in-up delay-2">Providing high-precision workforce solutions for the Gulf’s critical
+                infrastructure, energy, and industrial sectors. From the Philippines to Morocco, we source excellence.
+            </p>
+            <div class="hero-cta-group fade-in-up delay-3">
+                <a href="#about-us" class="btn btn-primary">Explore EIGHT INFINITY</a>
+                <a href="#contact-us" class="btn btn-secondary"><span style="color: var(--accent-color);">Transform your
+                        career</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions-section section-padding">
+        <div class="container">
+            <div class="section-header center-text">
+                <h2 class="section-title">Solutions</h2>
+                <p class="section-subtitle">Top companies trust our exceptional solutions that are backed by innovative
+                    technologies.</p>
+            </div>
+
+            <div class="solutions-grid">
+                <!-- Card 1 -->
+                <a href="#contact-us" class="solution-card fade-on-scroll">
+                    <div class="card-image" id="img-talent-solutions">
+                        <!-- Bg Image -->
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Oil & Gas Exploration</h3>
+                        <p>Specialized engineers and technical workforce for upstream and downstream operations.</p>
+                        <span class="card-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 2 -->
+                <a href="#contact-us" class="solution-card fade-on-scroll delay-1">
+                    <div class="card-image" id="img-workforce-mgmt">
+                        <!-- Bg Image -->
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Mega Infrastructure</h3>
+                        <p>Bulk recruitment for mega-projects, delivering skilled labor and project managers.</p>
+                        <span class="card-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Card 3 -->
+                <a href="#contact-us" class="solution-card fade-on-scroll delay-2">
+                    <div class="card-image" id="img-enterprise-sol">
+                        <!-- Bg Image -->
+                    </div>
+                    <div class="card-overlay">
+                        <h3>Industrial Support</h3>
+                        <p>End-to-end recruitment providing both skilled and general labor for scalable operations.</p>
+                        <span class="card-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise-section section-padding">
+        <div class="container center-text">
+            <h2 class="section-title">Our Expertise</h2>
+            <div class="expertise-grid">
+                <ul class="expertise-list fade-on-scroll">
+                    <li><i class="fas fa-oil-can"></i> Oil & Gas Exploration</li>
+                    <li><i class="fas fa-bridge"></i> Infrastructure</li>
+                    <li><i class="fas fa-hard-hat"></i> Civil & Structural</li>
+                </ul>
+                <ul class="expertise-list fade-on-scroll delay-1">
+                    <li><i class="fas fa-microchip"></i> Advanced Engineering</li>
+                    <li><i class="fas fa-industry"></i> Industrial Support</li>
+                    <li><i class="fas fa-laptop-code"></i> Technical Expertise</li>
+                </ul>
+                <ul class="expertise-list fade-on-scroll delay-2">
+                    <li><i class="fas fa-user-cog"></i> Operations</li>
+                    <li><i class="fas fa-box-open"></i> Logistics</li>
+                    <li><i class="fas fa-tools"></i> Maintenance</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="about-section">
+        <div class="about-header section-padding">
+            <div class="container center-text">
+                <h2 class="section-title">About EIGHT INFINITY</h2>
+                <p class="section-subtitle text-white">Empowering Innovation, Enabling People.</p>
+            </div>
+        </div>
+        <div class="container section-padding">
+            <div class="about-overview fade-on-scroll">
+                <h3 class="text-primary">About EIGHT INFINITY</h3>
+                <p class="lead-text">EIGHT INFINITY is a premier global workforce partner, dedicated to connecting
+                    top-tier talent from across Asia and Africa with industry leaders in the Gulf region. Based in the
+                    UAE, we specialize in high-scale recruitment solutions for the Oil & Gas, construction, and
+                    engineering sectors, ensuring that every placement drives progress and excellence.</p>
+            </div>
+
+            <div class="about-grid">
+                <!-- Mission -->
+                <div class="about-card fade-on-scroll delay-1">
+                    <div class="about-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>To build high-performance teams that thrive in the evolving global market by empowering
+                        businesses with innovative talent solutions and streamlined recruitment processes.</p>
+                </div>
+
+                <!-- Vision -->
+                <div class="about-card fade-on-scroll delay-2">
+                    <div class="about-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>To be the global leader in Human Capital management, recognized for our commitment to excellence,
+                        transparency, and the purity of our professional approach in everything we do.</p>
+                </div>
+
+                <!-- Values -->
+                <div class="about-card fade-on-scroll delay-3">
+                    <div class="about-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>Our Values</h3>
+                    <ul class="values-list">
+                        <li><strong>Integrity:</strong> Honesty and transparency in every interaction.</li>
+                        <li><strong>Innovation:</strong> Leading with technology-driven HR solutions.</li>
+                        <li><strong>Excellence:</strong> Delivering beyond what we commit.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Network Section -->
+    <section id="global-network" class="network-section section-padding">
+        <div class="network-bg-container">
+            <canvas id="network-canvas"></canvas>
+            <div class="network-overlay"></div>
+        </div>
+        <div class="container network-content">
+            <div class="section-header center-text">
+                <h2 class="section-title">Our Global Network</h2>
+                <p class="section-subtitle">Bridging borders across Asia and Africa to deliver excellence in the GCC.
+                </p>
+            </div>
+            <div class="network-grid">
+                <div class="country-card fade-on-scroll">
+                    <img src="https://flagcdn.com/w80/in.png" alt="India Flag" class="country-flag">
+                    <h4>India</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-1">
+                    <img src="https://flagcdn.com/w80/ph.png" alt="Philippines Flag" class="country-flag">
+                    <h4>Philippines</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-2">
+                    <img src="https://flagcdn.com/w80/ke.png" alt="Kenya Flag" class="country-flag">
+                    <h4>Kenya</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-3">
+                    <img src="https://flagcdn.com/w80/pk.png" alt="Pakistan Flag" class="country-flag">
+                    <h4>Pakistan</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-4">
+                    <img src="https://flagcdn.com/w80/bd.png" alt="Bangladesh Flag" class="country-flag">
+                    <h4>Bangladesh</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-5">
+                    <img src="https://flagcdn.com/w80/np.png" alt="Nepal Flag" class="country-flag">
+                    <h4>Nepal</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-6">
+                    <img src="https://flagcdn.com/w80/eg.png" alt="Egypt Flag" class="country-flag">
+                    <h4>Egypt</h4>
+                </div>
+                <div class="country-card fade-on-scroll delay-7">
+                    <img src="https://flagcdn.com/w80/ma.png" alt="Morocco Flag" class="country-flag">
+                    <h4>Morocco</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="value-prop-section section-padding">
+        <div class="container">
+            <div class="split-layout">
+                <div class="split-image fade-on-scroll">
+                    <div class="image-wrapper" id="img-value-prop">
+                        <!-- Image here -->
+                    </div>
+                </div>
+                <div class="split-content fade-on-scroll">
+                    <div class="big-stat">
+                        <span class="highlight">75%</span> of employers are unable to find the right fit.
+                    </div>
+                    <p>Finding the right fit for your team can be a daunting task. Our team of experienced recruiters
+                        specializes in identifying top talent across a variety of industries, and we work closely with
+                        our clients to understand their unique needs.</p>
+                    <a href="#contact-us" class="btn btn-primary">Start Your Career</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="testimonials-section section-padding text-white">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Don't take our word for it</h2>
+                <p class="section-subtitle text-white">Trust our clients</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card active">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="quote-text">"The speed of response from obtaining a proposal for an urgent requirement
+                            was remarkable and is one reason why we chose <span class="brand-inline">EIGHT
+                                INFINITY</span>."
+                        </p>
+                        <div class="attribution">
+                            <strong>HR Manager</strong>
+                            <span>Banking Sector</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="quote-text">"We assigned this project to <span class="brand-inline">EIGHT
+                                INFINITY</span> as
+                            it has a strict policy of not-charging any fees to the employees and has a high-level of
+                            ethics in recruitment process."</p>
+                        <div class="attribution">
+                            <strong>HR Manager</strong>
+                            <span>Semi-Govt. Entity</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="quote-text">"<span class="brand-inline">EIGHT INFINITY</span> was able to understand
+                            our
+                            requirement for an executive search and provided us with a valuable resource through a very
+                            professional approach with all stakeholders."</p>
+                        <div class="attribution">
+                            <strong>Recruitment Head</strong>
+                            <span>Government Entity</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 4 (New) -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="quote-text">"Finding specialized technical teams for our off-shore projects was a
+                            major hurdle until we partnered with <span class="brand-inline">EIGHT INFINITY</span>. Their
+                            industry-specific knowledge is unmatched."</p>
+                        <div class="attribution">
+                            <strong>Operations Director</strong>
+                            <span>Energy Major</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 5 (New) -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="quote-text">"Large-scale recruitment requires extreme precision. <span
+                                class="brand-inline">EIGHT INFINITY</span> delivered over 500 skilled professionals for
+                            our latest mega-project ahead of schedule."</p>
+                        <div class="attribution">
+                            <strong>Project Lead</strong>
+                            <span>Global Infrastructure Group</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 6 (New) -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="quote-text">"Their sourcing reach across Asia and Africa is the bridge that connects
+                            us to excellence. The quality of candidates from Kenya and Pakistan has transformed our
+                            operations."</p>
+                        <div class="attribution">
+                            <strong>General Manager</strong>
+                            <span>Industrial Synergy</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slider Pagination -->
+                <div class="slider-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                    <span class="dot" data-index="5"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Global Careers -->
+    <section id="careers" class="blog-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Global Careers</h2>
+                <p class="section-subtitle text-white">Explore high-impact opportunities in our global network.</p>
+            </div>
+
+            <!-- Dynamic Job Feed -->
+            <div id="job-feed-container" class="job-feed-grid">
+                <!-- Javascript will populate this -->
+                <div class="shimmer-card"></div>
+                <div class="shimmer-card"></div>
+                <div class="shimmer-card"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <div class="section-header center-text">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle text-white">Everything you need to know about working with EIGHT INFINITY</p>
+            </div>
+            <div class="faq-container">
+                <!-- For Employers -->
+                <div class="faq-category fade-on-scroll">
+                    <h3 class="faq-category-title"><i class="fas fa-building"></i> For Employers</h3>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>What industries do you specialize in?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We specialize in Oil & Gas, Infrastructure, Engineering, and Industrial sectors across
+                                the GCC. Our expertise spans from technical recruitment to bulk workforce solutions for
+                                mega-projects.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How quickly can you provide candidates?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Depending on the role complexity and volume, we can provide shortlisted candidates within
+                                7-14 days for standard positions, and 2-4 weeks for specialized or executive roles.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you charge fees to candidates?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>No. EIGHT INFINITY has a strict zero-fee policy for all job seekers. All recruitment
+                                costs are borne by the hiring organization.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- For Job Seekers -->
+                <div class="faq-category fade-on-scroll delay-1">
+                    <h3 class="faq-category-title"><i class="fas fa-user-tie"></i> For Job Seekers</h3>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>How do I apply for jobs?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You can browse our live job board above and click "Apply Now" on any role that interests
+                                you. Alternatively, submit your CV through our contact form to join our talent pool.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Which countries do you recruit from?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We source talent from India, Philippines, Pakistan, Bangladesh, Nepal, Kenya, Egypt,
+                                Morocco, and other strategic markets across Asia and Africa.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Do you provide visa support?</span>
+                            <i class="fas fa-chevron-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, we coordinate closely with our clients to facilitate visa processing and ensure
+                                compliance with GCC immigration requirements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Organizations -->
+    <section class="partners-section section-padding">
+        <div class="container">
+            <div class="section-header center-text">
+                <h2 class="section-title">Trusted by Industry Leaders</h2>
+                <p class="section-subtitle text-white">Organizations that rely on EIGHT INFINITY for their workforce
+                    needs</p>
+            </div>
+            <div class="partners-carousel">
+                <div class="partners-track">
+                    <div class="partner-logo">ADNOC</div>
+                    <div class="partner-logo">Saudi Aramco</div>
+                    <div class="partner-logo">Total Energies</div>
+                    <div class="partner-logo">Bechtel</div>
+                    <div class="partner-logo">Fluor Corporation</div>
+                    <div class="partner-logo">McDermott</div>
+                    <div class="partner-logo">Petrofac</div>
+                    <div class="partner-logo">Wood Group</div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="partner-logo">ADNOC</div>
+                    <div class="partner-logo">Saudi Aramco</div>
+                    <div class="partner-logo">Total Energies</div>
+                    <div class="partner-logo">Bechtel</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-us" class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-left">
+                    <h2 class="contact-main-title">Let's start a conversation</h2>
+                    <p class="contact-sub-title text-white">Ask us how we can help you.</p>
+
+                    <div class="contact-info-block-ref">
+                        <div class="contact-item-ref">
+                            <i class="fas fa-phone-alt contact-icon-ref"></i>
+                            <a href="tel:+97143573033" class="contact-link-ref">+971 4 357 3033</a>
+                        </div>
+
+                        <div class="contact-category-ref">
+                            <p class="category-label-ref">For job applications</p>
+                            <div class="contact-item-ref">
+                                <i class="far fa-envelope contact-icon-ref"></i>
+                                <a href="mailto:cv@eightinfinity.com" class="contact-link-ref">cv@eightinfinity.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-category-ref">
+                            <p class="category-label-ref">For business enquiries</p>
+                            <div class="contact-item-ref">
+                                <i class="far fa-envelope contact-icon-ref"></i>
+                                <a href="mailto:business@eightinfinity.com"
+                                    class="contact-link-ref">business@eightinfinity.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-category-ref">
+                            <p class="category-label-ref">For support and general enquiries</p>
+                            <div class="contact-item-ref">
+                                <i class="far fa-envelope contact-icon-ref"></i>
+                                <a href="mailto:info@eightinfinity.com"
+                                    class="contact-link-ref">info@eightinfinity.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card-ref">
+                    <h3>Request call back</h3>
+                    <form class="ref-contact-form">
+                        <div class="form-group-ref">
+                            <label>Service *</label>
+                            <div class="input-wrapper-ref">
+                                <select class="form-input-ref">
+                                    <option value="" disabled selected></option>
+                                    <option>I am a job seeker</option>
+                                    <option>Recruitment</option>
+                                    <option>Outsourcing</option>
+                                    <option>HR consulting</option>
+                                    <option>Other</option>
+                                </select>
+                                <i class="fas fa-chevron-down select-arrow-ref"></i>
+                            </div>
+                        </div>
+                        <div class="form-group-ref">
+                            <label>Name</label>
+                            <input type="text" class="form-input-ref">
+                        </div>
+                        <div class="form-group-ref">
+                            <label>Email</label>
+                            <input type="email" class="form-input-ref">
+                        </div>
+                        <div class="form-group-ref">
+                            <label>Phone *</label>
+                            <div class="input-wrapper-ref">
+                                <div class="country-picker-trigger-ref" id="country-trigger">
+                                    <span id="selected-flag">🌍</span>
+                                    <span id="selected-code">+971</span>
+                                    <i class="fas fa-chevron-down country-arrow-ref"></i>
+                                </div>
+                                <input type="tel" class="form-input-ref has-picker-ref" placeholder="00 000 0000">
+
+                                <!-- Country Dropdown -->
+                                <div class="country-dropdown-ref" id="country-dropdown">
+                                    <div class="country-search-box">
+                                        <input type="text" placeholder="Search country..." id="country-search">
+                                        <i class="fas fa-search"></i>
+                                    </div>
+                                    <ul class="country-list-ref" id="country-list">
+                                        <!-- Populated via JS -->
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group-ref">
+                            <label>Company Name *</label>
+                            <input type="text" class="form-input-ref">
+                        </div>
+                        <button type="submit" class="btn-ref-submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">EIGHT INFINITY</a>
+                <p>Bridging borders to deliver infinite global opportunities.</p>
+                <div class="contact-details-footer">
+                    <p><i class="fas fa-envelope"></i> info@eightinfinity.com</p>
+                    <p><i class="fas fa-phone-alt"></i> +971 4 357 3033</p>
+                </div>
+            </div>
+            <div class="footer-col social-col">
+                <h4>Connect</h4>
+                <div class="contact-details-footer-quick">
+                    <p><i class="fas fa-envelope"></i> info@eightinfinity.com</p>
+                    <p><i class="fas fa-phone-alt"></i> +971 4 357 3033</p>
+                </div>
+            </div>
+            <div class="footer-col locations-col">
+                <h4>Locations</h4>
+                <p class="footer-address">
+                    Eight Infinity FZ-LLC - FDRK0242<br>
+                    Compass Building - Alhamra Industrial Zone-FZ<br>
+                    Ras AlKhaimah, UAE
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container bottom-flex">
+                <div class="links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">HSE Policy</a>
+                    <a href="#">Quality Policy</a>
+                    <a href="#">Sitemap</a>
+                </div>
+                <div class="copyright">
+                    &copy; 2024 EIGHT INFINITY. All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="auth-modal" class="modal-overlay">
+        <div class="modal-card bubbly-glass">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-header">
+                <img src="images/logo.png" alt="Logo" class="modal-logo">
+                <h3 id="modal-title">Welcome Back</h3>
+                <p id="modal-subtitle">Login to your Global Workforce account</p>
+            </div>
+            <form id="auth-form" class="auth-form">
+                <div class="form-group-glass">
+                    <label for="auth-email">Email Address</label>
+                    <input type="email" id="auth-email" placeholder="name@company.com" required>
+                </div>
+                <div class="form-group-glass">
+                    <label for="auth-password">Password</label>
+                    <input type="password" id="auth-password" placeholder="••••••••" required>
+                </div>
+                <div class="auth-actions">
+                    <button type="submit" class="btn-primary auth-submit">Login</button>
+                </div>
+            </form>
+            <div class="modal-footer">
+                <p id="auth-toggle-text">Don't have an account? <a href="#" id="auth-toggle">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Apply / Join Talent Pool Modal -->
+    <div id="talent-pool-modal" class="modal-overlay">
+        <div class="modal-card bubbly-glass">
+            <button class="modal-close" id="talent-modal-close">&times;</button>
+            <div class="modal-header">
+                <img src="images/logo.png" alt="Logo" class="modal-logo">
+                <h3>Join Our Talent Pool</h3>
+                <p>Upload your CV and we'll match you with opportunities</p>
+            </div>
+            <form id="talent-pool-form" class="auth-form">
+                <div class="form-group-glass">
+                    <label for="talent-name">Full Name</label>
+                    <input type="text" id="talent-name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group-glass">
+                    <label for="talent-email">Email Address</label>
+                    <input type="email" id="talent-email" placeholder="name@email.com" required>
+                </div>
+                <div class="form-group-glass">
+                    <label for="talent-phone">Phone Number</label>
+                    <input type="tel" id="talent-phone" placeholder="+971 50 123 4567" required>
+                </div>
+                <div class="form-group-glass">
+                    <label for="talent-position">Desired Position</label>
+                    <select id="talent-position" required>
+                        <option value="">Select Position Type</option>
+                        <option value="engineering">Engineering & Technical</option>
+                        <option value="oil-gas">Oil & Gas Specialist</option>
+                        <option value="construction">Construction & Infrastructure</option>
+                        <option value="logistics">Logistics & Operations</option>
+                        <option value="management">Management & Leadership</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group-glass">
+                    <label for="talent-cv">Upload CV (PDF, DOC, DOCX)</label>
+                    <div class="file-upload-zone" id="cv-upload-zone">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Drag and drop your CV here or <span class="upload-link">browse</span></p>
+                        <input type="file" id="talent-cv" accept=".pdf,.doc,.docx" hidden>
+                        <span class="file-name"></span>
+                    </div>
+                </div>
+                <div class="auth-actions">
+                    <button type="submit" class="btn-primary auth-submit">Submit Application</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/hero-animation.js"></script>
+    <script src="js/network-animation.js"></script>
+</body>
+
+</html>
